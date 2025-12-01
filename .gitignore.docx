@@ -1,0 +1,16 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+*.exe
+*.pdb
+
+# Visual Studio user files
+*.suo
+*.user
+*.useros
+*.sln.docstates
+
+# EF Tools (Optional - ignore if you want migrations visible)
+Migrations/*.Designer.cs

@@ -1,0 +1,22 @@
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\final Project.exe.config
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\final Project.exe
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\final Project.pdb
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final Project.csproj.AssemblyReference.cache
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final Project.csproj.SuggestedBindingRedirects.cache
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final_Project.Form1.resources
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final_Project.Form2.resources
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final_Project.Form3.resources
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final_Project.Properties.Resources.resources
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final Project.csproj.GenerateResource.cache
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final Project.csproj.CoreCompileInputs.cache
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final Project.exe
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final Project.pdb
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\EntityFramework.dll
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\System.Data.SQLite.dll
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\EntityFramework.xml
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final Project.csproj.CopyComplete
+C:\Users\Hussein soft\source\repos\final Project\final Project\bin\Debug\SQLite.CodeFirst.dll
+C:\Users\Hussein soft\source\repos\final Project\final Project\obj\Debug\final_Project.Migrations.InitialCreate.resources
